@@ -3083,7 +3083,112 @@
         "daily_arxiv"
       ],
       "title": "SG-WAM: Self-Guided World Modeling in Geometry-Aware Policy Space"
+    },
+    "2612.07033": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models"
+    },
+    "2612.17132": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Real-Time VLAs with World Model Foresight"
+    },
+    "2612.17072": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills"
+    },
+    "2611.34449": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "HoloBrain-0.5 Technical Report"
+    },
+    "2612.16918": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos"
+    },
+    "2612.17172": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent"
+    },
+    "2611.32665": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models"
+    },
+    "2612.16633": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles"
+    },
+    "2612.15836": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "FoosBench: A Real-Robot Adversarial Benchmark"
+    },
+    "2612.11628": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation"
+    },
+    "2612.16278": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery"
+    },
+    "2505.20503": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Embodied AI with Foundation Models for Mobile Service Robots: A Systematic Review"
+    },
+    "2612.16143": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures"
+    },
+    "2612.16123": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies"
+    },
+    "2612.17024": {
+      "first_seen": "2026-12-11",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models"
     }
   },
-  "updated_at": "2026-09-10T15:55:41.420205+00:00"
+  "updated_at": "2026-12-11T08:09:46.456733+00:00"
 }
