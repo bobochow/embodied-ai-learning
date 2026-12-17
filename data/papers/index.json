@@ -3083,7 +3083,112 @@
         "daily_arxiv"
       ],
       "title": "SG-WAM: Self-Guided World Modeling in Geometry-Aware Policy Space"
+    },
+    "2612.26675": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation"
+    },
+    "2612.25745": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos"
+    },
+    "2602.10093": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking"
+    },
+    "2611.34449": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "HoloBrain-0.5 Technical Report"
+    },
+    "2612.25949": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing"
+    },
+    "2612.24777": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Predicting Semantic Latents for Robust and Efficient World-Action Models"
+    },
+    "2612.15277": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining"
+    },
+    "2611.37034": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation"
+    },
+    "2612.24688": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time"
+    },
+    "2612.24999": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future"
+    },
+    "2612.24864": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors"
+    },
+    "2612.24612": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly"
+    },
+    "2612.25945": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving"
+    },
+    "2612.25825": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs"
+    },
+    "2609.36352": {
+      "first_seen": "2026-12-18",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Waymark: Milestone Rewards for Long-Horizon Vision-Language-Action Policies"
     }
   },
-  "updated_at": "2026-09-10T15:55:41.420205+00:00"
+  "updated_at": "2026-12-17T20:41:39.611813+00:00"
 }
