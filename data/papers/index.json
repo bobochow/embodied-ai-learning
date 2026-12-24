@@ -3083,7 +3083,112 @@
         "daily_arxiv"
       ],
       "title": "SG-WAM: Self-Guided World Modeling in Geometry-Aware Policy Space"
+    },
+    "2610.39287": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation"
+    },
+    "2612.27445": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time"
+    },
+    "2612.37227": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Learning to Generalize across Visual Domains for Vision-Language-Action Models"
+    },
+    "2612.34336": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models"
+    },
+    "2612.37610": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent"
+    },
+    "2612.37738": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Ordered Action Transport for Generative Robot Policies"
+    },
+    "2612.37657": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh"
+    },
+    "2509.25681": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "dVLA: Diffusion Vision-Language-Action Model with Multimodal Chain-of-Thought"
+    },
+    "2609.32634": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "PF-RL: Progress Field Reinforcement Learning via Goal-Conditioned Value Geometry for Vision-Language-Action Models"
+    },
+    "2612.35592": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents"
+    },
+    "2603.17850": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models"
+    },
+    "2609.35575": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement"
+    },
+    "2612.38437": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency"
+    },
+    "2602.10098": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "VLA-JEPA: Enhancing Vision-Language-Action Model with Latent World Model"
+    },
+    "2510.03896": {
+      "first_seen": "2026-12-25",
+      "sources": [
+        "daily_arxiv"
+      ],
+      "title": "GAE: Unleashing Physical Potential of VLM with Generalizable Action Expert"
     }
   },
-  "updated_at": "2026-09-10T15:55:41.420205+00:00"
+  "updated_at": "2026-12-24T21:23:46.454651+00:00"
 }
